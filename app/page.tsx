@@ -53,29 +53,29 @@ export const metadata: Metadata = {
 
 const STREET = [
   {
-    src: '/images/hero/waterlooville-monarch-close.jpg',
-    alt: 'Detached red-brick home on Monarch Close, Waterlooville',
+    src: '/images/hero/waterlooville-wallis-road.jpg',
+    alt: 'Double bay-fronted house with white timber gables behind a low red-brick wall on Wallis Road, Waterlooville',
     label: 'Waterlooville',
     priority: true,
     position: 'center',
   },
   {
-    src: '/images/hero/drayton-sea-view-road.jpg',
-    alt: 'Bay-fronted red-brick bungalow on Sea View Road, Drayton',
+    src: '/images/hero/drayton-sea-view-road-v2.jpg',
+    alt: 'Red-brick bungalow with a bay window and entrance porch above a sloping front lawn on Sea View Road, Drayton',
     label: 'Drayton',
     priority: true,
     position: 'center',
   },
   {
-    src: '/images/hero/denmead-lowland-road.jpg',
-    alt: 'Brick homes across the green on Lowland Road, Denmead',
+    src: '/images/hero/denmead-lowland-road-v2.jpg',
+    alt: 'Brick terraced homes around a green in the Lowland Road cul-de-sac, Denmead',
     label: 'Denmead',
     priority: false,
     position: 'center',
   },
   {
-    src: '/images/hero/petersfield-buriton.jpg',
-    alt: 'Bay-windowed bungalow in Buriton, Petersfield',
+    src: '/images/hero/petersfield-buriton-kitchen.jpg',
+    alt: 'Kitchen with a vaulted pine ceiling, glazed dresser and French doors to the garden in a bungalow in Buriton, Petersfield',
     label: 'Petersfield',
     priority: false,
     position: 'center',
