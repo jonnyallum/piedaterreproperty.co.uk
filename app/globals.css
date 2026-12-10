@@ -16,28 +16,29 @@
    -------------------------------------------------------------------------- */
 :root {
   /* Grounds, warm paper, never pure white */
-  --pt-bone: #efe9d8; /* primary page ground */
-  --pt-oat: #e4dcc4; /* alternating section ground */
-  --pt-clay-mist: #d8cda9; /* tertiary ground, card wells */
-  --pt-shell: #fbe9a0; /* soft warm tint for hover fills */
+  --pt-bone: #f6f1e6; /* primary page ground */
+  --pt-oat: #ede5d3; /* alternating section ground */
+  --pt-clay-mist: #e2d8c1; /* tertiary ground, card wells */
+  --pt-shell: #efe3c6; /* soft warm tint for hover fills */
 
   /* Ink and structure */
-  --pt-ink: #231f19; /* headings, body, lines */
-  --pt-yellow: #ebc23f; /* signal yellow, the big surfaces */
-  --pt-black: #231f19; /* black, the accent surfaces */
-  --pt-indigo: #d6a92c; /* deep yellow, quiet silhouettes */
-  --pt-slate: #55524a; /* secondary body text, meta */
+  --pt-ink: #1a2b22; /* headings, body, lines */
+  --pt-yellow: #d6c08f; /* champagne gold: accents, highlight words, buttons on forest */
+  --pt-champagne: #ebe1c9; /* pale champagne, the big feature surfaces */
+  --pt-black: #1f3a2d; /* black, the accent surfaces */
+  --pt-indigo: #c2a771; /* deep yellow, quiet silhouettes */
+  --pt-slate: #4e5a51; /* secondary body text, meta */
 
   /* Pigments */
-  --pt-terracotta: #2d2820; /* signature warm, fills and display only */
-  --pt-sienna: #2b2b26; /* text-weight terracotta */
-  --pt-ochre: #231f19; /* accent surfaces: black panes, tabs, bars */
-  --pt-marigold: #2d2820; /* light and glow, sparingly */
-  --pt-madder: #26261f; /* deep plum-red, rare emphasis */
-  --pt-verdigris: #2d2820; /* lettings accent */
-  --pt-verdigris-d: #2b2b26; /* verdigris button-fill depth */
-  --pt-sage: #b5ad98; /* botanical neutral, dividers */
-  --pt-brass: #6f5600; /* antique bronze; 5.18:1 on bone, 4.55:1 on oat */
+  --pt-terracotta: #234235; /* signature warm, fills and display only */
+  --pt-sienna: #1f3a2d; /* text-weight terracotta */
+  --pt-ochre: #1f3a2d; /* accent surfaces: black panes, tabs, bars */
+  --pt-marigold: #234235; /* light and glow, sparingly */
+  --pt-madder: #16291f; /* deep plum-red, rare emphasis */
+  --pt-verdigris: #234235; /* lettings accent */
+  --pt-verdigris-d: #1a3226; /* verdigris button-fill depth */
+  --pt-sage: #bdb9a3; /* botanical neutral, dividers */
+  --pt-brass: #725a2a; /* antique bronze; 5.81:1 on ivory, 5.22:1 on oat, 5.03:1 on champagne */
 
   /* ---- Semantic roles, light scene ------------------------------------- */
   --c-ground: var(--pt-bone);
@@ -66,22 +67,22 @@
 
   /* ---- Gradients (each is used only over a grain overlay) --------------- */
   /* Maison surfaces are flat: ink, signal blue, paper. No diagonal washes. */
-  --grad-harbour-dusk: linear-gradient(var(--pt-yellow), var(--pt-yellow));
-  --grad-kiln: linear-gradient(var(--pt-yellow), var(--pt-yellow));
+  --grad-harbour-dusk: linear-gradient(var(--pt-champagne), var(--pt-champagne));
+  --grad-kiln: linear-gradient(var(--pt-champagne), var(--pt-champagne));
   --grad-kiln-hover: linear-gradient(var(--pt-indigo), var(--pt-indigo));
   --grad-tide: linear-gradient(var(--pt-indigo), var(--pt-indigo));
   --grad-bleach: linear-gradient(
     180deg,
-    rgba(239, 233, 216, 0.96),
-    rgba(239, 233, 216, 0)
+    rgba(246, 241, 230, 0.96),
+    rgba(246, 241, 230, 0)
   );
   --grad-salt-flat: radial-gradient(
       42rem 28rem at 12% 8%,
-      rgba(228, 220, 196, 0.55),
+      rgba(237, 229, 211, 0.55),
       transparent 60%
     ),
-    radial-gradient(38rem 26rem at 88% 22%, rgba(251, 233, 160, 0.35), transparent 60%),
-    radial-gradient(36rem 30rem at 60% 96%, rgba(239, 233, 216, 0.5), transparent 62%);
+    radial-gradient(38rem 26rem at 88% 22%, rgba(239, 227, 198, 0.35), transparent 60%),
+    radial-gradient(36rem 30rem at 60% 96%, rgba(246, 241, 230, 0.5), transparent 62%);
 
   /* ---- Motion ---------------------------------------------------------- */
   --ease-quill: cubic-bezier(0.16, 1, 0.3, 1);
@@ -117,10 +118,10 @@
   --arch-shallow: 0;
 
   /* ---- Warm shadows, no neutral grey ----------------------------------- */
-  --shadow-warm-sm: 0 2px 8px rgba(12, 12, 10, 0.08);
-  --shadow-warm: 0 8px 24px rgba(242, 194, 0, 0.18);
-  --shadow-warm-cta: 0 8px 24px rgba(242, 194, 0, 0.28);
-  --shadow-warm-lg: 0 20px 60px rgba(242, 194, 0, 0.2);
+  --shadow-warm-sm: 0 2px 8px rgba(16, 30, 23, 0.08);
+  --shadow-warm: 0 8px 24px rgba(194, 167, 113, 0.18);
+  --shadow-warm-cta: 0 8px 24px rgba(194, 167, 113, 0.28);
+  --shadow-warm-lg: 0 20px 60px rgba(194, 167, 113, 0.2);
 
   color-scheme: light;
 }
@@ -136,26 +137,26 @@
 /* Explicit toggle, plus .theme-dark so any container can be a local night scene. */
 :root[data-theme='dark'],
 .theme-dark {
-  --c-ground: #231f19;
-  --c-ground-alt: #2d2820;
-  --c-well: #2d2820;
-  --c-hover: #242420;
+  --c-ground: #13231b;
+  --c-ground-alt: #1a2e24;
+  --c-well: #1a2e24;
+  --c-hover: #1d3328;
 
-  --c-ink: #efe9d8;
-  --c-ink-soft: #bdb8a8;
-  --c-on-dark: #efe9d8;
+  --c-ink: #f3ede0;
+  --c-ink-soft: #c4c8bb;
+  --c-on-dark: #f3ede0;
 
-  --c-sales: #ebc23f;
-  --c-sales-ink: #f1d36f;
-  --c-lettings: #f1d36f;
-  --c-lettings-deep: #2d2820;
+  --c-sales: #d6c08f;
+  --c-sales-ink: #e3d3ad;
+  --c-lettings: #e3d3ad;
+  --c-lettings-deep: #1a2e24;
 
-  --c-ochre: #ebc23f;
-  --c-madder: #26261f;
-  --c-sage: #948d79;
-  --c-brass: #948d79;
+  --c-ochre: #d6c08f;
+  --c-madder: #16291f;
+  --c-sage: #8f9686;
+  --c-brass: #b7a678;
 
-  --grad-bleach: linear-gradient(180deg, rgba(12, 12, 10, 0.96), rgba(12, 12, 10, 0));
+  --grad-bleach: linear-gradient(180deg, rgba(16, 30, 23, 0.96), rgba(16, 30, 23, 0));
   --grain-opacity: 0.018;
   --grain-opacity-photo: 0.012;
   --gradient-opacity: 0.6;
@@ -175,7 +176,8 @@
   --color-well: var(--c-well);
   --color-hover: var(--c-hover);
   --color-ink: var(--c-ink);
-  --color-night: var(--pt-yellow);
+  --color-night: var(--pt-champagne);
+  --color-gold: var(--pt-yellow);
   --color-ink-soft: var(--c-ink-soft);
   --color-on-dark: var(--c-on-dark);
   --color-indigo: var(--pt-indigo);
@@ -258,10 +260,10 @@
   --ease-drift: cubic-bezier(0.25, 0.46, 0.45, 0.94);
 
   /* Warm shadows */
-  --shadow-warm-sm: 0 2px 8px rgba(12, 12, 10, 0.08);
-  --shadow-warm: 0 8px 24px rgba(242, 194, 0, 0.18);
-  --shadow-warm-cta: 0 8px 24px rgba(242, 194, 0, 0.28);
-  --shadow-warm-lg: 0 20px 60px rgba(12, 12, 10, 0.2);
+  --shadow-warm-sm: 0 2px 8px rgba(16, 30, 23, 0.08);
+  --shadow-warm: 0 8px 24px rgba(194, 167, 113, 0.18);
+  --shadow-warm-cta: 0 8px 24px rgba(194, 167, 113, 0.28);
+  --shadow-warm-lg: 0 20px 60px rgba(16, 30, 23, 0.2);
 
   /* Content container */
   --container-content: 82.5rem; /* 1320px max content width */
@@ -345,7 +347,7 @@
   .bg-ochre,
   .scene-black {
     --c-ink: var(--pt-bone);
-    --c-ink-soft: #bdb8a8;
+    --c-ink-soft: #c4c8bb;
     --c-on-dark: var(--pt-bone);
     --c-sales-ink: var(--pt-yellow);
     --c-ground: var(--pt-black);
@@ -451,11 +453,11 @@
     width: 100%;
     font-size: clamp(3.5rem, 20.5vw, 21rem);
     letter-spacing: -0.03em;
-    color: var(--pt-bone);
+    color: var(--pt-black);
     opacity: 0.96;
   }
   .brand-giant em {
-    color: var(--c-ochre);
+    color: var(--pt-brass);
   }
   .brand-giant .brand-a::before {
     background: var(--c-ochre);
@@ -482,17 +484,17 @@
     background:
       linear-gradient(
         90deg,
-        rgba(12, 12, 10, 0.98) 0%,
-        rgba(12, 12, 10, 0.9) 35%,
-        rgba(12, 12, 10, 0.48) 62%,
-        rgba(12, 12, 10, 0.12) 100%
+        rgba(16, 30, 23, 0.98) 0%,
+        rgba(16, 30, 23, 0.9) 35%,
+        rgba(16, 30, 23, 0.48) 62%,
+        rgba(16, 30, 23, 0.12) 100%
       ),
-      linear-gradient(0deg, rgba(12, 12, 10, 0.72), transparent 46%),
+      linear-gradient(0deg, rgba(16, 30, 23, 0.72), transparent 46%),
       repeating-linear-gradient(135deg, rgba(247, 242, 232, 0.018) 0 1px, transparent 1px 4px);
     pointer-events: none;
   }
   .home-hero-copy {
-    text-shadow: 0 2px 24px rgba(12, 12, 10, 0.35);
+    text-shadow: 0 2px 24px rgba(16, 30, 23, 0.35);
   }
   .home-hero-credit {
     position: absolute;
@@ -516,7 +518,7 @@
     position: absolute;
     inset: 0;
     z-index: var(--z-grain);
-    background: linear-gradient(0deg, rgba(12, 12, 10, 0.88), transparent 48%);
+    background: linear-gradient(0deg, rgba(16, 30, 23, 0.88), transparent 48%);
     pointer-events: none;
   }
 
@@ -1004,7 +1006,7 @@
     font-size: 1.55rem;
     font-weight: 700;
     color: #4285f4;
-    box-shadow: inset 0 0 0 1px rgba(12, 12, 10, 0.1);
+    box-shadow: inset 0 0 0 1px rgba(16, 30, 23, 0.1);
   }
   /* Reduced motion: stop entirely and let the reader scroll the row by hand. */
   @media (prefers-reduced-motion: reduce) {
@@ -1103,14 +1105,14 @@
     background:
       linear-gradient(
         90deg,
-        rgba(12, 12, 10, 0.93),
-        rgba(12, 12, 10, 0.56)
+        rgba(16, 30, 23, 0.93),
+        rgba(16, 30, 23, 0.56)
       ),
       linear-gradient(
         0deg,
-        rgba(12, 12, 10, 0.9) 0%,
-        rgba(12, 12, 10, 0.45) 68%,
-        rgba(12, 12, 10, 0.28) 100%
+        rgba(16, 30, 23, 0.9) 0%,
+        rgba(16, 30, 23, 0.45) 68%,
+        rgba(16, 30, 23, 0.28) 100%
       );
   }
   .home-hero-credit {
@@ -1203,7 +1205,7 @@
   html,
   body {
     background: #ffffff !important;
-    color: #0b1f26 !important;
+    color: #1a2b22 !important;
   }
 
   /* Chrome is rendered as direct children of body around #main. Hide it all and
@@ -1223,7 +1225,7 @@
   }
 
   #pt-print {
-    color: #0b1f26;
+    color: #1a2b22;
   }
 
   #pt-print img {

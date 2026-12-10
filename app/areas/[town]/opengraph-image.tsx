@@ -29,24 +29,24 @@ export default async function AreaOgImage({ params }: { params: Promise<{ town: 
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'space-between',
-          background: palette.indigo,
+          background: palette.black,
           color: palette.bone,
           padding: 72,
           fontFamily: 'serif',
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
-          <div style={{ width: 40, height: 40, borderRadius: 20, background: palette.brass }} />
-          <div style={{ fontSize: 28, color: palette.brass }}>{SITE.tradingName}</div>
+          <div style={{ width: 40, height: 40, borderRadius: 20, background: palette.yellow }} />
+          <div style={{ fontSize: 28, color: palette.yellow }}>{SITE.tradingName}</div>
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
-          <div style={{ height: 3, width: 120, background: palette.ochre }} />
-          <div style={{ fontSize: 40, color: palette.brass }}>Estate and letting agents in</div>
+          <div style={{ height: 3, width: 120, background: palette.yellow }} />
+          <div style={{ fontSize: 40, color: palette.yellow }}>Estate and letting agents in</div>
           <div style={{ fontSize: 96, lineHeight: 1, color: palette.bone }}>{name}</div>
         </div>
 
-        <div style={{ display: 'flex', fontSize: 26, color: palette.ochre }}>
+        <div style={{ display: 'flex', fontSize: 26, color: palette.yellow }}>
           piedaterreproperty.co.uk
         </div>
       </div>

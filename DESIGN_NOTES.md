@@ -15,6 +15,15 @@ a beige agency template with a terracotta button bolted on. Hold the middle.
 
 ## The palette logic
 
+**Current palette (10/12/2026, requested by Ash): deep forest green, warm ivory,
+subtle champagne gold.** Ivory (`--pt-bone`) and pale champagne
+(`--pt-champagne`) are the grounds and big feature surfaces; forest green
+(`--pt-black`, `--pt-ochre` and the old pigment slots) carries ink, panes and
+primary buttons; champagne gold (`--pt-yellow`, Tailwind `gold`) is accent only:
+highlight words, skylines, button labels on forest. Bronze (`--pt-brass`) is the
+text-weight gold. The token names below predate this palette and were kept so
+no component had to change.
+
 A restrained set of natural dye and mineral pigments on a warm paper ground,
 anchored by near-black ink. Never pure white, never pure black. Distribution
 law: 60% bone and oat grounds, 25% ink and indigo, 10% terracotta and ochre, 5%

@@ -149,7 +149,7 @@ export default function HomePage() {
             className="absolute bottom-[-4rem] left-[78%] h-[16rem] w-[16rem] -translate-x-1/2 rounded-full md:left-[58%] md:bottom-[-8rem] md:h-[40rem] md:w-[40rem]"
             style={{ background: 'var(--pt-bone)' }}
           />
-          <Skyline className="absolute inset-x-0 bottom-0 h-full w-full text-night" />
+          <Skyline className="absolute inset-x-0 bottom-0 h-full w-full text-gold" />
         </div>
       </section>
 

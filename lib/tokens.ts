@@ -8,34 +8,35 @@
  */
 
 export const palette = {
-  bone: '#efe9d8',
-  oat: '#e4dcc4',
-  clayMist: '#d8cda9',
-  shell: '#fbe9a0',
-  ink: '#231f19',
-  indigo: '#d6a92c',
-  slate: '#55524a',
-  terracotta: '#2d2820',
-  sienna: '#2b2b26',
-  ochre: '#231f19',
-  yellow: '#ebc23f',
-  black: '#231f19',
-  marigold: '#2d2820',
-  madder: '#26261f',
-  verdigris: '#2d2820',
-  verdigrisDeep: '#2b2b26',
-  sage: '#b5ad98',
-  brass: '#6f5600',
+  bone: '#f6f1e6',
+  oat: '#ede5d3',
+  clayMist: '#e2d8c1',
+  shell: '#efe3c6',
+  ink: '#1a2b22',
+  indigo: '#c2a771',
+  slate: '#4e5a51',
+  terracotta: '#234235',
+  sienna: '#1f3a2d',
+  ochre: '#1f3a2d',
+  yellow: '#d6c08f',
+  champagne: '#ebe1c9',
+  black: '#1f3a2d',
+  marigold: '#234235',
+  madder: '#16291f',
+  verdigris: '#234235',
+  verdigrisDeep: '#1a3226',
+  sage: '#bdb9a3',
+  brass: '#725a2a',
 } as const
 
 export const paletteDark = {
-  ground: '#231f19',
-  panel: '#2d2820',
-  ink: '#efe9d8',
-  inkSoft: '#bdb8a8',
-  terracotta: '#ebc23f',
-  verdigris: '#f1d36f',
-  ochre: '#ebc23f',
+  ground: '#13231b',
+  panel: '#1a2e24',
+  ink: '#f3ede0',
+  inkSoft: '#c4c8bb',
+  terracotta: '#d6c08f',
+  verdigris: '#e3d3ad',
+  ochre: '#d6c08f',
 } as const
 
 /** Theme colour for the browser chrome, light and dark. */
@@ -62,14 +63,14 @@ export const easing = {
  * for documentation. Computed with the WCAG 2.1 relative luminance formula.
  */
 export const contrast = {
-  inkOnBone: 17.36,
-  slateOnBone: 6.08,
-  siennaOnBone: 9.42,
-  boneOnVerdigrisDeep: 9.42,
-  inkOnYellow: 9.6,
-  yellowOnBlack: 9.6,
-  boneOnMadder: 12.71,
-  boneOnInk: 17.36,
+  inkOnBone: 13.2,
+  slateOnBone: 6.42,
+  siennaOnBone: 10.96,
+  boneOnVerdigrisDeep: 12.2,
+  inkOnYellow: 8.35,
+  yellowOnBlack: 6.93,
+  boneOnMadder: 13.6,
+  boneOnInk: 13.2,
 } as const
 
 export type PaletteKey = keyof typeof palette
