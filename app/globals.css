@@ -1417,3 +1417,73 @@ html.js .js-only {
   --c-on-dark: var(--fp-pane);
   color: var(--fp-pane);
 }
+
+/* ---- Forest finishing pass: light, depth and a little more gold -------- */
+
+/* Dark heroes catch a soft champagne light from the top right. */
+:root[data-palette='forest'] {
+  --grad-harbour-dusk: radial-gradient(70rem 42rem at 92% -10%, rgba(214, 192, 143, 0.13), transparent 62%),
+    radial-gradient(40rem 30rem at 0% 110%, rgba(38, 69, 55, 0.55), transparent 70%),
+    linear-gradient(var(--pt-champagne), var(--pt-champagne));
+  --grad-kiln: var(--grad-harbour-dusk);
+}
+
+/* The moon behind the skyline rises in champagne. */
+[data-palette='forest'] .hero-moon {
+  background: radial-gradient(
+    circle at 50% 42%,
+    rgba(214, 192, 143, 0.34) 0%,
+    rgba(214, 192, 143, 0.16) 48%,
+    rgba(214, 192, 143, 0.05) 68%,
+    transparent 72%
+  ) !important;
+}
+
+/* Window row of homes: gold glazing bars and gold town tags. */
+[data-palette='forest'] .window-row {
+  background-color: var(--pt-yellow);
+}
+[data-palette='forest'] .town-tag {
+  background-color: var(--pt-yellow);
+  color: var(--fp-pane);
+}
+
+/* Section bars open on a gold index tab with a gold sill. */
+[data-palette='forest'] .bg-night > .tabular.bg-ochre,
+[data-palette='forest'] .bg-night > span.w-3.bg-ochre {
+  background-color: var(--pt-yellow);
+  color: var(--fp-pane) !important;
+}
+[data-palette='forest'] .bg-night:has(> .tabular.bg-ochre),
+[data-palette='forest'] .bg-night:has(> span.w-3.bg-ochre) {
+  box-shadow: inset 0 -1px 0 color-mix(in srgb, var(--pt-yellow) 45%, transparent);
+}
+
+/* Headline figures read in gold. */
+[data-palette='forest'] .stat-value {
+  color: var(--pt-yellow);
+}
+
+/* Primary buttons lift with a soft gold glow. */
+[data-palette='forest'] .btn-sales,
+[data-palette='forest'] .btn-lettings {
+  box-shadow: 0 6px 22px rgba(214, 192, 143, 0.16);
+  transition:
+    transform var(--dur-micro) var(--ease-quill),
+    box-shadow var(--dur-ui) var(--ease-quill),
+    background-color var(--dur-micro) var(--ease-quill),
+    color var(--dur-micro) var(--ease-quill);
+}
+[data-palette='forest'] .btn-sales:hover,
+[data-palette='forest'] .btn-lettings:hover,
+[data-palette='forest'] .bg-ochre .btn-sales:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(214, 192, 143, 0.28);
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-palette='forest'] .btn-sales:hover,
+  [data-palette='forest'] .btn-lettings:hover,
+  [data-palette='forest'] .bg-ochre .btn-sales:hover {
+    transform: none;
+  }
+}

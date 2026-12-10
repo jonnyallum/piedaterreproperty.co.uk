@@ -49,7 +49,7 @@ export function StatsBand() {
         <MullionGrid className="mt-10 border-ochre bg-[var(--pt-ochre)] sm:grid-cols-3">
           {STATS.map((st) => (
             <Cell key={st.label} ground={st.ground} className="flex min-h-56 flex-col justify-between">
-              <p className="font-display text-display leading-none">{st.value}</p>
+              <p className="stat-value font-display text-display leading-none">{st.value}</p>
               <p className="mt-6 text-lead">{st.label}</p>
             </Cell>
           ))}

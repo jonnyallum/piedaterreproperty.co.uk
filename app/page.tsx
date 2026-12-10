@@ -57,24 +57,28 @@ const STREET = [
     alt: 'Detached red-brick home on Monarch Close, Waterlooville',
     label: 'Waterlooville',
     priority: true,
+    position: 'center',
   },
   {
-    src: '/images/archive/portfolio__02__wallis-road-waterlooville.jpg',
-    alt: 'Double bay-fronted house on Wallis Road, Waterlooville',
-    label: 'Waterlooville',
+    src: '/images/archive/portfolio__55__sea-view-road-drayton.jpg',
+    alt: 'Red-brick bungalow with a front lawn on Sea View Road, Drayton',
+    label: 'Drayton',
     priority: true,
+    position: '45% center',
   },
   {
-    src: '/images/archive/portfolio__04__bevan-road-lovedean.jpg',
-    alt: 'Semi-detached house with a garage on Bevan Road, Lovedean',
-    label: 'Lovedean',
+    src: '/images/archive/portfolio__29__west-street-fareham.jpg',
+    alt: 'Brick terrace and courtyard on West Street, Fareham',
+    label: 'Fareham',
     priority: false,
+    position: '30% center',
   },
   {
-    src: '/images/archive/portfolio__70__the-curve-lovedean.jpg',
-    alt: 'Chalet bungalow on The Curve, Lovedean',
-    label: 'Lovedean',
+    src: '/images/archive/portfolio__49__buriton-petersfield.jpg',
+    alt: 'Bay-fronted bungalow in Buriton, Petersfield',
+    label: 'Petersfield',
     priority: false,
+    position: '45% center',
   },
 ] as const
 
@@ -146,7 +150,7 @@ export default function HomePage() {
             (Spinnaker Tower included) cut out in black. */}
         <div className="relative h-[17rem] overflow-hidden bg-ochre md:h-[26rem]" aria-hidden="true">
           <div
-            className="absolute bottom-[-4rem] left-[78%] h-[16rem] w-[16rem] -translate-x-1/2 rounded-full md:left-[58%] md:bottom-[-8rem] md:h-[40rem] md:w-[40rem]"
+            className="absolute bottom-[-4rem] left-[78%] h-[16rem] w-[16rem] -translate-x-1/2 rounded-full md:left-[58%] md:bottom-[-8rem] md:h-[40rem] md:w-[40rem] hero-moon"
             style={{ background: 'var(--pt-bone)' }}
           />
           <Skyline className="absolute inset-x-0 bottom-0 h-full w-full text-gold" />
@@ -156,7 +160,7 @@ export default function HomePage() {
       {/* The window row: four homes as panes, one frame, hairline mullions. */}
       <section className="surface-paper">
         <ul
-          className="mx-auto grid w-full max-w-content grid-cols-2 gap-[var(--pane-gap)] bg-ink p-[var(--pane-gap)] md:grid-cols-4"
+          className="mx-auto grid w-full max-w-content grid-cols-2 gap-[var(--pane-gap)] bg-ink p-[var(--pane-gap)] md:grid-cols-4 window-row"
           aria-label="Homes we look after"
         >
           {STREET.map((door) => (
@@ -168,8 +172,9 @@ export default function HomePage() {
                 priority={door.priority}
                 sizes="(max-width: 48rem) 50vw, 25vw"
                 className="object-cover"
+                style={{ objectPosition: door.position }}
               />
-              <span className="absolute bottom-0 left-0 z-10 bg-ochre px-3 py-2 text-xs font-bold uppercase tracking-[0.14em] text-ink">
+              <span className="town-tag absolute bottom-0 left-0 z-10 bg-ochre px-3 py-2 text-xs font-bold uppercase tracking-[0.14em] text-ink">
                 {door.label}
               </span>
             </li>
