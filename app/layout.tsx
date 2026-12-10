@@ -46,7 +46,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-GB" suppressHydrationWarning data-scroll-behavior="smooth">
+    <html lang="en-GB" suppressHydrationWarning data-scroll-behavior="smooth" data-palette="forest">
       <body className={fontVariables}>
         {/* Consent Mode v2 defaults: denied for every signal until consent. This
             raw inline script parses before any tag, guaranteeing order. */}

@@ -1253,3 +1253,167 @@
 html.js .js-only {
   display: block;
 }
+
+/* ==========================================================================
+   FOREST palette (trial, 10/12/2026). The light scene reversed: forest green
+   is the ground, ivory the type, champagne gold the accent. Switched on by
+   data-palette="forest" on <html>; remove the attribute to return to ivory.
+   Unlayered on purpose so it wins over the utility layer.
+   ========================================================================== */
+:root[data-palette='forest'] {
+  --fp-pane: #12241a; /* deep panes, darker than the ground */
+
+  /* Grounds become greens */
+  --pt-bone: #1f3a2d; /* ground; ivory 10.96:1 */
+  --pt-oat: #1a3226;
+  --pt-clay-mist: #264537; /* wells; ivory 9.37:1, gold 5.93:1 */
+  --pt-shell: #2c4c3d;
+  --pt-champagne: #16291f; /* big feature surfaces, deeper than ground */
+
+  /* Type becomes ivory */
+  --pt-ink: #f6f1e6;
+  --pt-slate: #c9cdbf; /* 7.62:1 on ground */
+
+  /* Dark fills become deep green; text-weight pigments become gold */
+  --pt-black: var(--fp-pane);
+  --pt-ochre: var(--fp-pane);
+  --pt-terracotta: var(--fp-pane);
+  --pt-madder: var(--fp-pane);
+  --pt-verdigris-d: var(--fp-pane);
+  --pt-sienna: #d6c08f; /* sales ink, 6.93:1 on ground */
+  --pt-verdigris: #e3d3ad; /* lettings ink, 8.34:1 on ground */
+  --pt-marigold: #d6c08f;
+
+  /* Gold */
+  --pt-yellow: #d6c08f; /* deep green on it 9.12:1 */
+  --pt-indigo: #c2a771;
+  --pt-brass: #cdb784; /* 6.29:1 on ground */
+  --pt-sage: #5f7466;
+
+  --c-on-dark: #f6f1e6;
+  --c-ochre: var(--pt-ochre);
+
+  --grad-bleach: linear-gradient(180deg, rgba(31, 58, 45, 0.96), rgba(31, 58, 45, 0));
+  --grad-salt-flat: none;
+  --grain-opacity: 0.02;
+
+  color-scheme: dark;
+}
+
+/* Deep panes keep ivory type and gold accents. */
+[data-palette='forest'] .bg-ochre,
+[data-palette='forest'] .scene-black {
+  --c-ink: #f6f1e6;
+  --c-ink-soft: #c9cdbf;
+  --c-on-dark: #f6f1e6;
+  --c-ground: var(--fp-pane);
+  color: #f6f1e6;
+}
+
+/* Ochre used as type or rule on the ground reads as gold. */
+[data-palette='forest'] .text-ochre {
+  color: var(--pt-yellow);
+}
+[data-palette='forest'] .border-ochre {
+  border-color: var(--pt-yellow);
+}
+
+/* Headline emphasis: a gold bar with deep green type, everywhere. */
+[data-palette='forest'] :where(h1, h2, h3, h4, .font-display, .marquee-item) em:not(.brand-word em),
+[data-palette='forest'] :where(h1, h2, h3, h4, .font-display, .marquee-item) .italic {
+  background-image: linear-gradient(transparent 14%, var(--pt-yellow) 14%, var(--pt-yellow) 98%, transparent 98%);
+  color: var(--fp-pane) !important;
+}
+
+/* Primary buttons: gold fill, deep green label; ivory on hover. */
+[data-palette='forest'] .btn-sales,
+[data-palette='forest'] .bg-ochre .btn-sales,
+[data-palette='forest'] .scene-black .btn-sales,
+[data-palette='forest'] .btn-icon {
+  background-color: var(--pt-yellow);
+  color: var(--fp-pane);
+}
+[data-palette='forest'] .btn-sales:hover,
+[data-palette='forest'] .bg-ochre .btn-sales:hover,
+[data-palette='forest'] .scene-black .btn-sales:hover,
+[data-palette='forest'] .btn-icon:hover {
+  background-color: #f6f1e6;
+  color: var(--fp-pane);
+  box-shadow: none;
+}
+[data-palette='forest'] .btn-secondary.btn-invert:hover,
+[data-palette='forest'] .bg-ochre .btn-secondary.btn-invert:hover {
+  color: var(--fp-pane);
+}
+
+/* Panes that fill with "ink" on hover would go ivory under ivory type. */
+[data-palette='forest'] .hover\:bg-ink:hover {
+  background-color: var(--fp-pane);
+}
+
+/* Footer wordmark */
+[data-palette='forest'] .brand-giant {
+  color: #f6f1e6;
+}
+[data-palette='forest'] .brand-giant em {
+  color: var(--pt-yellow);
+  background-image: none;
+}
+
+/* Logo: gold "terre" and accent, never a highlighter bar. */
+[data-palette='forest'] .brand-word em,
+[data-palette='forest'] .brand-lockup[data-tone='on-dark'] .brand-word em {
+  color: var(--pt-yellow);
+  background-image: none;
+}
+[data-palette='forest'] .brand-a::before,
+[data-palette='forest'] .brand-lockup[data-tone='on-dark'] .brand-a::before {
+  background: var(--pt-yellow);
+}
+
+/* Section bars and hovered cards hard-code dark type for a light bar. */
+[data-palette='forest'] [class~='text-[color:var(--pt-black)]'],
+[data-palette='forest'] .group:hover [class~='group-hover:text-[color:var(--pt-black)]'] {
+  color: #f6f1e6;
+}
+
+/* Photo cards: deep green while the image loads, not ivory. */
+[data-palette='forest'] .property-card {
+  background-color: var(--fp-pane);
+}
+
+/* Lettings primary: same gold treatment as sales. */
+[data-palette='forest'] .btn-lettings {
+  background-color: var(--pt-yellow);
+  color: var(--fp-pane);
+}
+
+/* Window grids: gold frame, deep green glazing bars and empty panes. */
+[data-palette='forest'] .mullion-grid {
+  background-color: var(--fp-pane);
+  border-color: var(--pt-yellow);
+}
+
+/* Lettings-deep used as type on the ground. */
+[data-palette='forest'] .text-lettings-deep {
+  color: #e3d3ad;
+}
+
+/* Dark page heroes force gold emphasis type from a utility layer, which
+   outranks this block, so the bar steps aside and the word reads in gold. */
+[data-palette='forest'] [class~='[&_em]:!text-[color:var(--pt-yellow)]'] em:not(.brand-word em) {
+  background-image: none;
+}
+
+/* Decorative window panes in dark heroes: green glass, not ivory. */
+[data-palette='forest'] .bg-ochre > .bg-ink {
+  background-color: var(--pt-clay-mist);
+}
+
+/* Deep gold bands keep deep green type. */
+[data-palette='forest'] .bg-indigo {
+  --c-ink: var(--fp-pane);
+  --c-ink-soft: var(--fp-pane);
+  --c-on-dark: var(--fp-pane);
+  color: var(--fp-pane);
+}
