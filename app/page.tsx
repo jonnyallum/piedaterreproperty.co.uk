@@ -53,32 +53,32 @@ export const metadata: Metadata = {
 
 const STREET = [
   {
-    src: '/images/archive/portfolio__15__monarch-close-waterlooville.jpg',
+    src: '/images/hero/waterlooville-monarch-close.jpg',
     alt: 'Detached red-brick home on Monarch Close, Waterlooville',
     label: 'Waterlooville',
     priority: true,
     position: 'center',
   },
   {
-    src: '/images/archive/portfolio__55__sea-view-road-drayton.jpg',
-    alt: 'Red-brick bungalow with a front lawn on Sea View Road, Drayton',
+    src: '/images/hero/drayton-sea-view-road.jpg',
+    alt: 'Bay-fronted red-brick bungalow on Sea View Road, Drayton',
     label: 'Drayton',
     priority: true,
-    position: '45% center',
+    position: 'center',
   },
   {
-    src: '/images/archive/portfolio__29__west-street-fareham.jpg',
-    alt: 'Brick terrace and courtyard on West Street, Fareham',
-    label: 'Fareham',
+    src: '/images/hero/denmead-lowland-road.jpg',
+    alt: 'Brick homes across the green on Lowland Road, Denmead',
+    label: 'Denmead',
     priority: false,
-    position: '30% center',
+    position: 'center',
   },
   {
-    src: '/images/archive/portfolio__49__buriton-petersfield.jpg',
-    alt: 'Bay-fronted bungalow in Buriton, Petersfield',
+    src: '/images/hero/petersfield-buriton.jpg',
+    alt: 'Bay-windowed bungalow in Buriton, Petersfield',
     label: 'Petersfield',
     priority: false,
-    position: '45% center',
+    position: 'center',
   },
 ] as const
 
