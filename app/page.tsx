@@ -112,37 +112,58 @@ export default function HomePage() {
       <JsonLd data={[realEstateAgentJsonLd(), faqPageJsonLd(HOME_FAQS)]} />
 
       {/* 1. Hero: a full-width headline, then a "street" of four arched doorways
-          photographed on real homes we look after, standing on one ground line. */}
-      <section className="surface-harbour-dusk text-on-dark">
-        <div className="mx-auto w-full max-w-content px-6 pb-12 pt-28 md:px-8 md:pb-16 md:pt-36">
-          <Reveal className="flex flex-wrap items-center justify-between gap-x-8 gap-y-2">
-            <Eyebrow className="font-bold text-ochre">
-              Estate and letting agents / Portchester / Since 2011
-            </Eyebrow>
-            <a href={SITE.phone.href} className="eyebrow tabular text-on-dark">
-              {SITE.phone.display}
-            </a>
-          </Reveal>
-          <h1 className="mt-8 text-hero">
-            A foot on
-            <br />
-            <span className="block pl-[8vw] md:pl-[14vw]">
-              the <em>ground.</em>
-            </span>
-          </h1>
-          <div className="mt-10 grid items-end gap-8 md:grid-cols-12">
-            <Reveal delay={120} className="text-lead text-on-dark md:col-span-5">
-              We sell, let and look after homes across Portsmouth, Havant, Waterlooville, Emsworth and Hayling Island. Local
-              knowledge, one steady team, and {years} years of relationships on this coast.
+          photographed on real homes we look after, standing on one ground line.
+          The hazy house panorama sits behind the headline at low strength, a
+          texture under the sage rather than a photograph to read. */}
+      <section className="relative isolate overflow-hidden surface-harbour-dusk text-on-dark">
+        <div className="relative">
+          <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+            <Image
+              src="/images/hero/hazy-house-panorama.webp"
+              alt=""
+              fill
+              priority
+              sizes="100vw"
+              className="object-cover object-center"
+            />
+            <div
+              className="absolute inset-0"
+              style={{
+                background:
+                  'linear-gradient(180deg, color-mix(in srgb, var(--pt-bone) 80%, transparent) 0%, color-mix(in srgb, var(--pt-bone) 90%, transparent) 50%, var(--pt-bone) 100%)',
+              }}
+            />
+          </div>
+          <div className="relative mx-auto w-full max-w-content px-6 pb-12 pt-28 md:px-8 md:pb-16 md:pt-36">
+            <Reveal className="flex flex-wrap items-center justify-between gap-x-8 gap-y-2">
+              <Eyebrow className="font-bold text-ochre">
+                Estate and letting agents / Portchester / Since 2011
+              </Eyebrow>
+              <a href={SITE.phone.href} className="eyebrow tabular text-on-dark">
+                {SITE.phone.display}
+              </a>
             </Reveal>
-            <Reveal delay={180} className="flex flex-wrap gap-4 md:col-span-7 md:justify-end">
-              <Link href="/sales/free-valuation" className="btn btn-sales">
-                Value my home
-              </Link>
-              <Link href="/properties" className="btn btn-secondary btn-invert">
-                Explore homes
-              </Link>
-            </Reveal>
+            <h1 className="mt-8 text-hero">
+              A foot on
+              <br />
+              <span className="block pl-[8vw] md:pl-[14vw]">
+                the <em>ground.</em>
+              </span>
+            </h1>
+            <div className="mt-10 grid items-end gap-8 md:grid-cols-12">
+              <Reveal delay={120} className="text-lead text-on-dark md:col-span-5">
+                We sell, let and look after homes across Portsmouth, Havant, Waterlooville, Emsworth and Hayling Island. Local
+                knowledge, one steady team, and {years} years of relationships on this coast.
+              </Reveal>
+              <Reveal delay={180} className="flex flex-wrap gap-4 md:col-span-7 md:justify-end">
+                <Link href="/sales/free-valuation" className="btn btn-sales">
+                  Value my home
+                </Link>
+                <Link href="/properties" className="btn btn-secondary btn-invert">
+                  Explore homes
+                </Link>
+              </Reveal>
+            </div>
           </div>
         </div>
 
