@@ -15,14 +15,15 @@ a beige agency template with a terracotta button bolted on. Hold the middle.
 
 ## The palette logic
 
-**Current palette (10/12/2026, requested by Ash): deep forest green, warm ivory,
-subtle champagne gold.** Ivory (`--pt-bone`) and pale champagne
-(`--pt-champagne`) are the grounds and big feature surfaces; forest green
-(`--pt-black`, `--pt-ochre` and the old pigment slots) carries ink, panes and
-primary buttons; champagne gold (`--pt-yellow`, Tailwind `gold`) is accent only:
-highlight words, skylines, button labels on forest. Bronze (`--pt-brass`) is the
-text-weight gold. The token names below predate this palette and were kept so
-no component had to change.
+**Current palette (12/12/2026, requested by Charisma): smoky sage green, warm
+ivory, subtle champagne gold.** The live `data-palette="forest"` scene uses
+muted sage and olive-grey (`--pt-bone`, `--pt-oat`, `--pt-black`, `--pt-ochre`
+and the old pigment slots) for the ground, panes and primary buttons, with ivory
+(`--pt-ink`) type. Champagne gold (`--pt-yellow`, Tailwind `gold`) is accent
+only: highlight words, skylines, button labels on sage. Bronze (`--pt-brass`) is
+the text-weight gold. The unswitched light scene keeps ivory and pale champagne
+grounds. The token names below predate this palette and were kept so no
+component had to change.
 
 A restrained set of natural dye and mineral pigments on a warm paper ground,
 anchored by near-black ink. Never pure white, never pure black. Distribution

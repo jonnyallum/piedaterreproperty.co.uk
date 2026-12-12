@@ -1255,45 +1255,46 @@ html.js .js-only {
 }
 
 /* ==========================================================================
-   FOREST palette (trial, 10/12/2026). The light scene reversed: forest green
-   is the ground, ivory the type, champagne gold the accent. Switched on by
+   SAGE palette. The light scene reversed: smoky sage green is the ground,
+   ivory the type, champagne gold the accent. The attribute name "forest" is
+   retained for compatibility with existing selectors. Switched on by
    data-palette="forest" on <html>; remove the attribute to return to ivory.
    Unlayered on purpose so it wins over the utility layer.
    ========================================================================== */
 :root[data-palette='forest'] {
-  --fp-pane: #12241a; /* deep panes, darker than the ground */
+  --fp-pane: #22281f; /* deep olive panes, darker than the ground */
 
-  /* Grounds become greens */
-  --pt-bone: #1f3a2d; /* ground; ivory 10.96:1 */
-  --pt-oat: #1a3226;
-  --pt-clay-mist: #264537; /* wells; ivory 9.37:1, gold 5.93:1 */
-  --pt-shell: #2c4c3d;
-  --pt-champagne: #16291f; /* big feature surfaces, deeper than ground */
+  /* Grounds become muted sage and olive-grey */
+  --pt-bone: #363f31; /* ground; ivory 9.75:1 */
+  --pt-oat: #2f362b;
+  --pt-clay-mist: #404a3a; /* wells; ivory 8.25:1, gold 5.22:1 */
+  --pt-shell: #45503f;
+  --pt-champagne: #2a3126; /* big feature surfaces, deeper than ground */
 
   /* Type becomes ivory */
   --pt-ink: #f6f1e6;
-  --pt-slate: #c9cdbf; /* 7.62:1 on ground */
+  --pt-slate: #c9cdbf; /* 6.78:1 on ground */
 
-  /* Dark fills become deep green; text-weight pigments become gold */
+  /* Dark fills become deep olive; text-weight pigments become gold */
   --pt-black: var(--fp-pane);
   --pt-ochre: var(--fp-pane);
   --pt-terracotta: var(--fp-pane);
   --pt-madder: var(--fp-pane);
   --pt-verdigris-d: var(--fp-pane);
-  --pt-sienna: #d6c08f; /* sales ink, 6.93:1 on ground */
-  --pt-verdigris: #e3d3ad; /* lettings ink, 8.34:1 on ground */
+  --pt-sienna: #d6c08f; /* sales ink, 6.17:1 on ground */
+  --pt-verdigris: #e3d3ad; /* lettings ink, 7.42:1 on ground */
   --pt-marigold: #d6c08f;
 
   /* Gold */
-  --pt-yellow: #d6c08f; /* deep green on it 9.12:1 */
+  --pt-yellow: #d6c08f; /* pane on it 8.48:1 */
   --pt-indigo: #c2a771;
-  --pt-brass: #cdb784; /* 6.29:1 on ground */
-  --pt-sage: #5f7466;
+  --pt-brass: #d2bd8b; /* 5.96:1 on ground, 5.04:1 on wells */
+  --pt-sage: #728568;
 
   --c-on-dark: #f6f1e6;
   --c-ochre: var(--pt-ochre);
 
-  --grad-bleach: linear-gradient(180deg, rgba(31, 58, 45, 0.96), rgba(31, 58, 45, 0));
+  --grad-bleach: linear-gradient(180deg, rgba(54, 63, 49, 0.96), rgba(54, 63, 49, 0));
   --grad-salt-flat: none;
   --grain-opacity: 0.02;
 
@@ -1318,14 +1319,14 @@ html.js .js-only {
   border-color: var(--pt-yellow);
 }
 
-/* Headline emphasis: a gold bar with deep green type, everywhere. */
+/* Headline emphasis: a gold bar with deep olive type, everywhere. */
 [data-palette='forest'] :where(h1, h2, h3, h4, .font-display, .marquee-item) em:not(.brand-word em),
 [data-palette='forest'] :where(h1, h2, h3, h4, .font-display, .marquee-item) .italic {
   background-image: linear-gradient(transparent 14%, var(--pt-yellow) 14%, var(--pt-yellow) 98%, transparent 98%);
   color: var(--fp-pane) !important;
 }
 
-/* Primary buttons: gold fill, deep green label; ivory on hover. */
+/* Primary buttons: gold fill, deep olive label; ivory on hover. */
 [data-palette='forest'] .btn-sales,
 [data-palette='forest'] .bg-ochre .btn-sales,
 [data-palette='forest'] .scene-black .btn-sales,
@@ -1377,7 +1378,7 @@ html.js .js-only {
   color: #f6f1e6;
 }
 
-/* Photo cards: deep green while the image loads, not ivory. */
+/* Photo cards: deep olive while the image loads, not ivory. */
 [data-palette='forest'] .property-card {
   background-color: var(--fp-pane);
 }
@@ -1388,7 +1389,7 @@ html.js .js-only {
   color: var(--fp-pane);
 }
 
-/* Window grids: gold frame, deep green glazing bars and empty panes. */
+/* Window grids: gold frame, deep olive glazing bars and empty panes. */
 [data-palette='forest'] .mullion-grid {
   background-color: var(--fp-pane);
   border-color: var(--pt-yellow);
@@ -1410,7 +1411,7 @@ html.js .js-only {
   background-color: var(--pt-clay-mist);
 }
 
-/* Deep gold bands keep deep green type. */
+/* Deep gold bands keep deep olive type. */
 [data-palette='forest'] .bg-indigo {
   --c-ink: var(--fp-pane);
   --c-ink-soft: var(--fp-pane);
@@ -1423,7 +1424,7 @@ html.js .js-only {
 /* Dark heroes catch a soft champagne light from the top right. */
 :root[data-palette='forest'] {
   --grad-harbour-dusk: radial-gradient(70rem 42rem at 92% -10%, rgba(214, 192, 143, 0.13), transparent 62%),
-    radial-gradient(40rem 30rem at 0% 110%, rgba(38, 69, 55, 0.55), transparent 70%),
+    radial-gradient(40rem 30rem at 0% 110%, rgba(64, 74, 58, 0.55), transparent 70%),
     linear-gradient(var(--pt-champagne), var(--pt-champagne));
   --grad-kiln: var(--grad-harbour-dusk);
 }
