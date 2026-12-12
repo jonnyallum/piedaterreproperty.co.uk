@@ -115,7 +115,7 @@ export default function HomePage() {
           left and base for type, and the skyline returns in the footer. */}
       <section className="relative isolate min-h-[clamp(30rem,62vh,40rem)] overflow-hidden">
         <Image
-          src="/images/hero/hazy-house-panorama.webp"
+          src="/images/hero/hampshire-house-panorama.webp"
           alt=""
           fill
           priority
