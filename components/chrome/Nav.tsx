@@ -41,26 +41,21 @@ export function Nav() {
   }, [overlay])
 
   const solid = scrolled
-  // Over the black home hero, before scrolling, the chrome reads light on dark.
-  const light = overlay && !solid
+  // The chrome is always the deep olive pane, darker than the sage field.
+  const light = true
   const closeMenu = useCallback(() => setMenuOpen(false), [])
 
   return (
     <header
-      className={cn(
-        'fixed inset-x-0 top-0 transition-colors',
-        solid ? 'bg-ground/90 backdrop-blur-md' : 'bg-transparent'
-      )}
+      className="fixed inset-x-0 top-0 bg-ochre/95 backdrop-blur-md transition-colors"
       style={{ zIndex: 'var(--z-nav)' }}
       data-scrolled={solid || undefined}
     >
-      {solid ? (
-        <div
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-px"
-          style={{ background: 'color-mix(in srgb, var(--c-brass) 45%, transparent)' }}
-          aria-hidden="true"
-        />
-      ) : null}
+      <div
+        className="pointer-events-none absolute inset-x-0 bottom-0 h-px"
+        style={{ background: 'color-mix(in srgb, var(--c-brass) 45%, transparent)' }}
+        aria-hidden="true"
+      />
 
       <div className="mx-auto flex max-w-content items-center justify-between gap-6 px-6 py-4 md:px-8">
         <Logo tone={light ? 'on-dark' : 'ink'} />
