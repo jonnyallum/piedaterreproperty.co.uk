@@ -25,6 +25,12 @@ the text-weight gold. The unswitched light scene keeps ivory and pale champagne
 grounds. The token names below predate this palette and were kept so no
 component had to change.
 
+The page sits on a fixed smoked-sage field: a warm champagne light from the top
+right, a sage bloom from the lower left, and a vertical falloff into deep olive.
+The editorial bands are slightly translucent so that field shows through, and
+the dark scene carries deeper warm shadows under panels rather than the light
+scene's gold haze.
+
 A restrained set of natural dye and mineral pigments on a warm paper ground,
 anchored by near-black ink. Never pure white, never pure black. Distribution
 law: 60% bone and oat grounds, 25% ink and indigo, 10% terracotta and ochre, 5%

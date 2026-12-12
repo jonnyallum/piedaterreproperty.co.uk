@@ -31,7 +31,7 @@ function openingHoursSummary() {
 export function Footer() {
   const year = new Date().getFullYear()
   return (
-    <footer className="bg-night text-on-dark">
+    <footer className="bg-ochre text-on-dark">
       {/* Call strip */}
       <div className="bg-ground text-ink">
         <div className="mx-auto flex max-w-content flex-col gap-6 px-6 py-10 md:flex-row md:items-center md:justify-between md:px-8 md:py-14">
