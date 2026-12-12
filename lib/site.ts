@@ -83,8 +83,6 @@ export const SITE = {
     tpoSalesCode: false, // confirm
     professionalIndemnity: false, // confirm: PI extended to estate agency work
   },
-
-  managedHomesCopy: 'around 35 managed homes',
 } as const
 
 export type OpeningHour = (typeof SITE.openingHours)[number]

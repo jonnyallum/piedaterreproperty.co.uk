@@ -27,7 +27,10 @@ export const metadata: Metadata = pageMeta({
  */
 const NUMBERS = [
   { value: yearsTrading(), label: 'years on this coastline' },
-  { value: 35, prefix: '~', label: 'homes under management' },
+  {
+    value: COVERAGE.primary.length + COVERAGE.wider.length + COVERAGE.secondary.length,
+    label: 'towns, villages and suburbs on our patch',
+  },
   { value: COVERAGE.primary.length + COVERAGE.wider.length, label: 'principal coastal areas covered' },
 ]
 
@@ -118,11 +121,11 @@ export default function AboutPage() {
               a decade and longer.
             </p>
             <p className="measure mt-4 text-body text-ink-soft">
-              Staying small was a choice, not a limit. Around {SITE.managedHomesCopy.replace('around ', '')}
-              {' '}sit on our managed book, and we keep it a size we can actually manage, so that
-              every property has a person who knows it rather than a file in a queue. When a
-              tenant calls, someone who has stood in that kitchen answers. When a landlord needs
-              a decision, they speak to the person who made the last one.
+              Nothing is managed from a desk in another city. Every home on our books has
+              someone who knows it: the street, the boiler, the tenant, the last decision made
+              about it. When a tenant calls, they speak to a person who has stood in that
+              kitchen. When a landlord needs an answer, they get the person who made the last
+              call, not a queue.
             </p>
             <p className="measure mt-4 text-body text-ink-soft">
               Managing a home well is unglamorous work, and that is rather the point. It is
@@ -154,11 +157,11 @@ export default function AboutPage() {
       <section className="mx-auto max-w-content px-6 py-24 md:px-8">
         <Eyebrow>The team</Eyebrow>
         <h2 className="mt-3 max-w-2xl text-h2">
-          A small team, and you will know their <em className="italic">names</em>.
+          A local team, and you will know their <em className="italic">names</em>.
         </h2>
         <p className="measure mt-4 text-body text-ink-soft">
-          We are a compact, local team rather than a branch network. Charisma&rsquo;s portrait is
-          now in place; rather than fill the rest of this page with stock photographs or grey
+          We are an independent firm, not a branch network. Charisma&rsquo;s portrait is
+          now in place. Rather than fill the rest of this page with stock photographs or grey
           silhouettes, we are waiting for proper portraits of the people you will actually deal
           with.
         </p>
@@ -246,7 +249,7 @@ export default function AboutPage() {
             {NUMBERS.map((n) => (
               <div key={n.label}>
                 <p className="font-display text-display leading-none text-sales-ink">
-                  <CountUp to={n.value} prefix={n.prefix} />
+                  <CountUp to={n.value} />
                 </p>
                 <p className="mt-2 text-lead text-ink-soft">{n.label}</p>
               </div>

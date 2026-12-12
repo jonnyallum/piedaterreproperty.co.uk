@@ -403,7 +403,7 @@ export const FAQ_DATA: FaqEntry[] = [
     question: 'Which areas do you cover?',
     answer: [
       'We work across Portsmouth, Havant, Waterlooville, Emsworth and Hayling Island, plus places such as Portchester, Fareham, Gosport, Denmead and Petersfield.',
-      'Knowing a small area properly is the whole point of an independent local agent, so we do not claim to cover the entire county. If you are just outside our patch, ask us anyway and we will tell you honestly whether we are the right firm.',
+      'Knowing one area properly is the whole point of an independent local agent, so we do not claim to cover the entire county. If you are just outside our patch, ask us anyway and we will tell you honestly whether we are the right firm.',
     ],
     relatedLinks: [{ label: 'The towns we cover', href: '/areas' }],
   },
@@ -445,8 +445,8 @@ export const FAQ_DATA: FaqEntry[] = [
     group: 'General',
     question: 'Who will I actually deal with?',
     answer: [
-      'The same small team throughout. You are not passed between departments or handed to a call centre in another city. The person who values your property is the person who sees it through.',
-      'It is the main reason people choose an established independent over a chain, and it is the part of the service we protect most carefully by keeping our book a size we can genuinely manage.',
+      'The same people throughout. You are not passed between departments or handed to a call centre in another city. The person who values your property is the person who sees it through.',
+      'It is the main reason people choose an established independent over a chain, and it is the part of the service we protect most carefully.',
     ],
     relatedLinks: [{ label: 'About the firm', href: '/about' }],
   },

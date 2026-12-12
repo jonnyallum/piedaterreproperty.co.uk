@@ -9,7 +9,7 @@ import { SectionBar } from '@/components/primitives/SectionBar'
 export const metadata: Metadata = pageMeta({
   title: 'Why a local agent',
   description:
-    'An honest comparison of online-only agents, national chains and a small local firm, so you can choose the right one to sell your home.',
+    'An honest comparison of online-only agents, national chains and an independent local firm, so you can choose the right one to sell your home.',
   path: '/sales/why-a-local-agent',
 })
 
@@ -25,9 +25,9 @@ const OPTIONS = [
     cost: 'You can become one file among hundreds, valued by someone you never see again and progressed by a team you have not met. Targets are set far from your town.',
   },
   {
-    name: 'A small local firm',
+    name: 'An independent local firm',
     good: 'One patch known street by street, the same person from valuation to completion, and an office you can walk into.',
-    cost: 'We are honest about this: we do not carry a national brand. Our working area is Portsmouth, Havant, Waterlooville, Emsworth and Hayling Island, and the towns around them, and we only take on homes the same local team can service properly.',
+    cost: 'We are honest about this: we do not carry a national brand. Our working area is Portsmouth, Havant, Waterlooville, Emsworth and Hayling Island, and the towns around them, and we only take on homes we can service properly.',
   },
 ]
 
@@ -76,7 +76,7 @@ export default function WhyLocalAgentPage() {
             Three ways to sell. An <em className="italic">honest</em> look at each.
           </>
         }
-        lead="There is a right answer for your home, and it is not always us. Here is a fair account of the choices, including where a firm this size falls short."
+        lead="There is a right answer for your home, and it is not always us. Here is a fair account of the choices, including where an independent firm falls short."
       />
 
       <section className="mx-auto max-w-content px-6 py-24 md:px-8">
@@ -131,7 +131,7 @@ export default function WhyLocalAgentPage() {
           </div>
           <p className="mt-4 text-small text-ink-soft">
             Scroll the table sideways on a narrow screen. Every claim here is one we can stand
-            behind, including the limits of a firm our size.
+            behind, including the limits of an independent firm.
           </p>
         </div>
       </section>

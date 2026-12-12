@@ -62,7 +62,7 @@ export default function SalesHubPage() {
 
       {/* 2. The three pillars */}
       <Pillars
-        eyebrow="Why instruct a firm this small"
+        eyebrow="Why instruct a local firm"
         heading={
           <>
             New to sales. Not new to <em className="italic">these streets</em>.

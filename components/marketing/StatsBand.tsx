@@ -8,7 +8,7 @@
 import Image from 'next/image'
 import { Cell, MullionGrid } from '@/components/primitives/Mullion'
 import { SectionBar } from '@/components/primitives/SectionBar'
-import { SITE, yearsTrading } from '@/lib/site'
+import { COVERAGE, SITE, yearsTrading } from '@/lib/site'
 
 const CREDENTIALS = [
   {
@@ -37,9 +37,14 @@ const CREDENTIALS = [
 
 export function StatsBand() {
   const years = yearsTrading()
+  const places = COVERAGE.primary.length + COVERAGE.wider.length + COVERAGE.secondary.length
   const STATS = [
     { value: String(years), label: 'years on this coastline', ground: 'yellow' as const },
-    { value: '~35', label: 'homes under management', ground: 'black' as const },
+    {
+      value: String(places),
+      label: 'towns, villages and suburbs on our patch',
+      ground: 'black' as const,
+    },
     { value: 'Solent', label: 'South Coast and Hampshire coverage', ground: 'black' as const },
   ]
   return (
