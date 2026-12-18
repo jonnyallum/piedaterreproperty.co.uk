@@ -7,8 +7,8 @@ import { areaSlugs } from '@/content/areas/pages'
  * Generated sitemap (prompt 11 E). Enumerates every indexable route: the static
  * marketing and service pages, all five area pages, every property including sold
  * and let ones, and the FAQ page. The internal style guide, the API, the
- * thank-you pages and the review short link are deliberately excluded, matching
- * robots.
+ * thank-you pages, the review short link and the noindex campaign landings
+ * (`/sales/landlords` and `/sales/thinking-of-selling`) are deliberately excluded.
  *
  * lastModified is taken from real content dates where we have them (properties),
  * so it means something, rather than from the build clock. Property entries carry
@@ -34,7 +34,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       { path: '/sales/how-we-sell', priority: 0.7, changeFrequency: 'monthly' },
       { path: '/sales/fees', priority: 0.7, changeFrequency: 'monthly' },
       { path: '/sales/why-a-local-agent', priority: 0.6, changeFrequency: 'monthly' },
-      { path: '/sales/landlords', priority: 0.6, changeFrequency: 'monthly' },
       { path: '/sales/free-valuation', priority: 0.8, changeFrequency: 'monthly' },
       { path: '/lettings/why-choose-us', priority: 0.7, changeFrequency: 'monthly' },
       { path: '/lettings/fees', priority: 0.7, changeFrequency: 'monthly' },
